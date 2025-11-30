@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "${id}",
+	"version": "${version}",
+	"name": "${name}",
+	"description": "description",
+	"authors": [
+		{
+			"name": "axialeaa",
+			"contact": {
+				"homepage": "https://github.com/axialeaa"
+			}
+		}
+	],
+	"contributors": [],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/mod-id",
+		"sources": "https://github.com/axialeaa/ExampleMod",
+		"issues": "https://github.com/axialeaa/ExampleMod/issues"
+	},
+	"license": "LGPLv3",
+	"icon": "assets/mod-id/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.axialeaa.modid.ExampleMod"
+		]
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.github_releases": "https://github.com/axialeaa/ExampleMod/releases",
+				"modmenu.modrinth": "https://modrinth.com/mod/mod-id"
+			}
+		}
+	},
+	"mixins": [
+		"mod-id.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${loader}",
+		"minecraft": "${target}",
+		"java": ">=${java_version}",
+		"fabric": "*"
+	}
+}
